@@ -109,6 +109,7 @@ Retrieval-Augmented Generation frameworks and local search engines for querying 
 - [Milvus](https://github.com/milvus-io/milvus) - Cloud-native vector database for scalable similarity search and AI applications.
 - [txtai](https://github.com/neuml/txtai) - All-in-one embeddings database for semantic search, LLM orchestration, and language model workflows.
 - [Vanna](https://github.com/vanna-ai/vanna) - RAG framework for SQL generation. Train on your database schema and documentation.
+- [VeritasGraph](https://github.com/bibinprathap/VeritasGraph) - Builds a knowledge graph from documents and answers questions with citations to the original sources.
 
 ## LLM Agents & Frameworks
 
