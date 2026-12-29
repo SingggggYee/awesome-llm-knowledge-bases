@@ -64,6 +64,7 @@ LLM-powered tools that organize, compile, and structure knowledge into coherent 
 Tools for checking consistency, finding gaps, and maintaining quality in markdown knowledge bases.
 
 - **[kb-lint](https://github.com/SingggggYee/kb-lint)** - Linter for markdown knowledge bases. Detects broken links, orphan pages, inconsistent terminology, and coverage gaps.
+- [ClickHouse Loom](https://github.com/ClickHouse/loom) - Self-hosted knowledge server for coding agents that links Markdown docs and lessons to the code they describe and flags sections whose code changed.
 - [Markdownlint](https://github.com/DavidAnson/markdownlint) - Style checker and linting tool for markdown files. Enforces consistent formatting.
 - [markdown-link-check](https://github.com/tcort/markdown-link-check) - Checks all hyperlinks in markdown files for broken or dead links.
 - [Obsidian Linter](https://github.com/platers/obsidian-linter) - Obsidian plugin that enforces consistent markdown formatting and style rules across your vault.
